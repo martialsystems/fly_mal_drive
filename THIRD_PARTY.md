@@ -1,6 +1,6 @@
 # Third-party materials
 
-Original `fly_mal_drive` code is MIT (see `LICENSE`). That license does not relicense research data.
+Original `fly_mal_drive` code is MITNC-1.0 (see `LICENSE`). That license does not relicense research data.
 
 ## MaleCNS
 

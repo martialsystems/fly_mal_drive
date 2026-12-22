@@ -1,6 +1,6 @@
 # Agent notes: fly_mal_drive
 
-MIT for original code. FlyWire and MaleCNS remain under their published licenses (typically CC BY 4.0).
+MITNC-1.0 for original code. FlyWire and MaleCNS remain under their published licenses (typically CC BY 4.0).
 
 Question: Does cVA (DA1 or LH intermediates) synapse onto the mAL IDs that make the -8810?
 
